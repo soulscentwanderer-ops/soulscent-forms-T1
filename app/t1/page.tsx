@@ -415,7 +415,7 @@ export default function T1Page() {
             今天是起點。如果你想更深地認識自己的嗅覺——讓我們用 75 分鐘，為你的氣味立一張肖像。
           </div>
           <a
-            href="https://www.instagram.com/soulscent.xiuxiu"
+            href="https://soulscent.art/scent-curation/#the-portrait"
             target="_blank"
             rel="noopener noreferrer"
             style={{
